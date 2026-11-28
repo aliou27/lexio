@@ -2,7 +2,7 @@
 
 **Un guide ouvert pour apprendre l'anglais. Du premier mot jusqu'à l'anglais du travail.**
 
-Un projet de **The Academy You Need**, écrit par Aliou Ba (Mbaye).
+Un projet de **The Academy You Need**, écrit par Aliou Ba.
 
 ---
 
