@@ -116,7 +116,7 @@ Creative Commons BY-SA 4.0. Partage, utilise en classe, adapte. Cite la source e
 
 ## Qui je suis
 
-**Aliou Ba**, Mbaye pour mes élèves. Formateur d'anglais, fondateur de The Academy You Need, auteur du livre *The English You Need*.
+**Aliou Ba**. Formateur d'anglais, fondateur de The Academy You Need, auteur du livre *The English You Need*.
 
 - [aliouba.org](https://aliouba.org)
 - [academy.aliouba.org](https://academy.aliouba.org)

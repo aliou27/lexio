@@ -66,7 +66,7 @@ Au début, ça fait peur. Des inconnus, en direct. Mais c'est justement l'entra�
 
 Une appli créée par **Papa Aly Kane**. Elle est construite sur l'idée de l'*input compréhensible* du linguiste Stephen Krashen : on apprend une langue en recevant beaucoup de contenus qu'on comprend, juste un peu au-dessus de son niveau.
 
-C'est exactement l'idée du [chapitre 02](02-ecouter-dabord.md). Disponible sur le Google Play Store.
+C'est exactement l'idée du [chapitre 02](02-ecouter-dabord.md). Disponible sur le Google Play Store et sur l'App Store.
 
 ---
 
